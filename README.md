@@ -11,8 +11,12 @@ Cover Flow PSP will always be free. If you enjoy it, feel free to support me on
 
 | | |
 |---|---|
-| ![Games without box art as UMD discs](docs/screenshots/umd-look.png) | ![The PS1 tab](docs/screenshots/ps1-tab.png) |
-| ![Game info](docs/screenshots/info-card.png) | ![Cover Flow PSP Setup](docs/screenshots/setup.png) |
+| ![The PS1 tab](docs/screenshots/ps1-tab.png) | ![The Game Boy tab](docs/screenshots/gb-tab.png) |
+| ![The NES tab](docs/screenshots/nes-tab.png) | ![Homebrew and games without box art as UMD discs](docs/screenshots/umd-look.png) |
+
+**Cover Flow PSP Setup** (on your PC) finds your games and downloads their box art:
+
+<img src="docs/screenshots/setup.png" alt="Cover Flow PSP Setup" width="460">
 
 **Up and running in two minutes:**
 
