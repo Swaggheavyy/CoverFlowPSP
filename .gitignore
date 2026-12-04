@@ -1,0 +1,14 @@
+# build output
+*.o
+*.elf
+*.prx
+PARAM.SFO
+EBOOT.PBP
+release/
+tools/__pycache__/
+__pycache__/
+# full databases and previews made by the tools (the snapshot, setup_db.json.gz, is kept)
+tools/cache/
+# reports and logs
+covers_report.txt
+log.txt

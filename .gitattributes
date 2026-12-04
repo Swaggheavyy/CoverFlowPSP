@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.PNG binary
+*.bin binary
+*.cvr binary
+*.mp3 binary
+*.snd binary
+*.AT3 binary
+*.gz binary
+*.otf binary
+*.ico binary

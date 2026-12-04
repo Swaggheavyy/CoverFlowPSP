@@ -1,0 +1,25 @@
+Cover Flow PSP Setup on a Mac or on Linux
+=========================================
+
+This is the same Setup as the Windows app, as Python scripts.
+
+1. Install Python 3 (python.org; on Linux it's usually there already,
+   with tkinter: on Ubuntu/Debian "sudo apt install python3-tk").
+
+2. Open a terminal in this folder and install the two picture libraries:
+
+       python3 -m pip install pillow numpy
+
+3. Connect your PSP (Settings -> USB Connection) or put its memory card
+   in your computer, then run:
+
+       python3 setup_gui.py
+
+4. Pick your PSP (or press Browse and choose the memory card), keep
+   "Download the real box art" ticked, and press Install.
+
+Keep this folder inside the Cover Flow PSP download: Setup installs the
+app from the PSP folder next to it.
+
+No Python? Copy the PSP folder from the download to your memory card by
+hand. Cover Flow PSP then makes your covers itself on the PSP.

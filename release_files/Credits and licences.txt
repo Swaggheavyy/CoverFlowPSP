@@ -1,0 +1,47 @@
+Cover Flow PSP 1.0 - credits and licences
+==========================================
+
+Cover Flow PSP and Cover Flow PSP Setup were made by SwaggHeavyy.
+Free to download, use and share.
+
+Inspired by RetroFlow (PS Vita, by jimbob4000) and Cover Flow Pro (PS3).
+
+
+Box art and game information (downloaded by Setup, not included here)
+-----------------------------------------------------------------------
+ * RetroFlow cover collection: github.com/jimbob4000/hexflow-covers
+ * libretro-thumbnails: github.com/libretro-thumbnails
+ * libretro-database (Redump and No-Intro data): github.com/libretro/libretro-database
+Box art belongs to the games' publishers.
+
+
+Inside the PSP app (EBOOT.PBP)
+------------------------------
+ * PSPSDK and the pspdev toolchain (BSD licence) - Licences/PSPSDK.txt
+ * newlib (C library) - Licences/newlib.txt
+ * libpng - Licences/libpng.txt
+ * zlib - Licences/zlib.txt
+ * This software is based in part on the work of the Independent JPEG
+   Group (libjpeg) - Licences/libjpeg (IJG).txt
+ * minimp3 by lieff (CC0, public domain)
+ * Inter typeface by Rasmus Andersson (SIL Open Font License 1.1),
+   drawn into the app's font picture. rsms.me/inter
+ * The music stations and sound effects were made for Cover Flow PSP.
+
+
+Inside Cover Flow PSP Setup
+---------------------------
+ * Python (PSF licence) - Licences/Python.txt
+ * Pillow (MIT-CMU licence) - Licences/Pillow.txt
+ * NumPy (BSD licence) - Licences/numpy.txt
+ * PyInstaller bootloader (GPL with an exception for bundled apps)
+   - Licences/PyInstaller.txt
+ * Inter typeface (SIL Open Font License 1.1; the licence notice is
+   inside each font file) - scripts.sil.org/OFL
+
+
+Trademarks
+----------
+PSP, PlayStation and UMD are trademarks of Sony Interactive
+Entertainment. Game Boy and NES are trademarks of Nintendo.
+Cover Flow PSP isn't affiliated with or endorsed by either.

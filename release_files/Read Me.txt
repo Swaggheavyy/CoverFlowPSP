@@ -1,0 +1,214 @@
+=====================================================================
+  COVER FLOW PSP  1.0                              by SwaggHeavyy
+=====================================================================
+
+Your PSP games, PS1 games, Game Boy and NES games as a 3D shelf of
+covers, like RetroFlow on the Vita. Pick one, press X, and it starts.
+
+Free, forever. No ads, nothing locked.
+
+
+---------------------------------------------------------------------
+ WHAT YOU NEED
+---------------------------------------------------------------------
+
+ * A PSP (any model, PSP Go too) with custom firmware: ARK-4 is
+   recommended (PRO and LME work too). Custom firmware is what lets
+   Cover Flow PSP start your games.
+ * A Windows PC for the easy install. (Mac or Linux: see further down.)
+ * Internet on the PC if you want the real box art. (Optional.)
+
+ The PSP itself never needs the internet: every cover is put on the
+ memory card by the PC.
+
+
+---------------------------------------------------------------------
+ INSTALL: THE EASY WAY (about 2 minutes)
+---------------------------------------------------------------------
+
+ 1. Unzip this download anywhere on your PC.
+
+ 2. Connect your PSP, either way works:
+      - With a USB cable: on the PSP go to Settings -> USB Connection
+        and press X. Leave it on that screen.
+      - Or take the memory card out of the PSP and put it in your
+        PC's card reader.
+
+ 3. Double-click "Cover Flow PSP Setup.exe".
+      Windows might say "Windows protected your PC", because the app
+      is new and not signed by a company. Click "More info", then
+      "Run anyway".
+
+ 4. Your PSP is picked for you. Keep "Download the real box art"
+    ticked and press Install.
+
+ 5. When it says Done: eject the PSP (or the card) safely, leave
+    USB Connection, and open Game -> Memory Stick -> Cover Flow PSP.
+
+ That's it. Run Setup again whenever you add games: it only updates
+ what changed and keeps your settings.
+
+
+---------------------------------------------------------------------
+ WHAT SETUP DOES
+---------------------------------------------------------------------
+
+ * Installs (or updates) Cover Flow PSP in PSP/GAME/CoverFlowPSP.
+ * Finds all your games, in all four tabs, the same way the PSP app
+   does (see "Where your games go").
+ * Reads each game's disc ID (or ROM checksum), goes online and
+   downloads its real box art, then shrinks it to fit the PSP.
+ * Any game with no box art online (homebrew, rare games), or every
+   game if there's no internet: Setup makes its cover from the game's
+   own XMB pictures, the icon and background you see on the PSP's
+   home menu. PSP games made like that show as UMD discs, with the
+   game's picture on the disc and its name on the label.
+ * Tells you what it did, in plain words, and anything it couldn't
+   do ("I can't find your PSP", "no internet", "no emulator for your
+   NES games"...). The full list is in the Setup report (button at
+   the bottom of Setup, and a copy in PSP/GAME/CoverFlowPSP).
+
+ Setup only talks to GitHub, to download the cover pictures. Nothing
+ about you is sent anywhere.
+
+
+---------------------------------------------------------------------
+ INSTALL WITHOUT SETUP (Mac, Linux, or if you prefer)
+---------------------------------------------------------------------
+
+ Copy the PSP folder from this download to the top of your memory
+ card (say yes to merging it with the PSP folder already there).
+
+ The first time Cover Flow PSP starts, it makes every game's cover
+ from its XMB pictures (this happens once; press O to skip and it
+ carries on next time). PSP games show as UMD discs, PS1 games as
+ jewel cases. Run Setup later, on any PC with internet, to swap in
+ the real box art.
+
+ Mac or Linux with Python 3: the "Setup for Mac and Linux" folder has
+ the same Setup. Open "How to run.txt" in there.
+
+
+---------------------------------------------------------------------
+ WHERE YOUR GAMES GO (on the memory card)
+---------------------------------------------------------------------
+
+ PSP games (.iso .cso .zso)    ISO   (subfolders are fine, one level)
+ PSN games and homebrew        PSP/GAME/<a folder>/EBOOT.PBP
+ PS1 games (EBOOTs made with   PSP/GAME/<a folder>/EBOOT.PBP
+   pop-fe or PSX2PSP)
+ GBA, Game Boy, Game Boy       ROMS  (or your emulator's own folder,
+   Color and NES ROMs                like PSP/GAME/RetroArch/roms)
+
+ Game Boy and NES games need an emulator in PSP/GAME:
+ RetroArch for PSP (cores: gpSP or mGBA for GBA; Gambatte for Game
+ Boy; FCEUmm, Nestopia or QuickNES for NES), or gpSP / NesterJ.
+ Cover Flow PSP opens each game straight in the right one.
+
+ PSP Go: games on the internal storage are found too.
+ Tabs only show up for consoles you have games for.
+
+
+---------------------------------------------------------------------
+ USING IT
+---------------------------------------------------------------------
+
+ Left / Right      browse              X         play
+ Up / Down         jump A to Z         Triangle  game info
+ L / R             switch tabs         START     settings
+ SELECT            next song
+
+ In a PSP game's info, Square switches it between a UMD disc and a
+ game case.
+
+ Settings you might like:
+  * UI Color, Background (or your own pictures), Sound Effects
+    (XMB, Alien, Computer and more), Music (built-in ambient
+    stations, or your own MP3s).
+  * Homebrew Look: UMD Disc or Game Case, for homebrew and for every
+    game whose cover was made from its XMB pictures.
+  * Game Cases: 3D cases or flat covers. Reflections. Moving
+    Background. Show FPS.
+  * Find New Games: looks for games you added since, and makes their
+    covers. (Cover Flow PSP also does this by itself when it starts.)
+  * Show All Homebrew / PSN: off shows only the games Setup listed.
+
+ Your own music: put .mp3 files in PSP/GAME/CoverFlowPSP/data/music
+ Your own backgrounds: .png or .jpg in PSP/GAME/CoverFlowPSP/data/backgrounds
+
+
+---------------------------------------------------------------------
+ IF SOMETHING ISN'T RIGHT
+---------------------------------------------------------------------
+
+ Setup says "I can't find your PSP"
+   On the PSP, the USB Connection screen has to be showing. Try
+   another USB cable (some only charge) or another USB port. With a
+   card reader, check the card is pushed in. Then press Refresh, or
+   press Browse and pick the memory card yourself.
+
+ Windows or my antivirus won't open Setup
+   New apps that aren't signed by a company often get flagged. Use
+   "More info -> Run anyway", or install by copying the PSP folder by
+   hand (see above) and run Setup later.
+
+ A game has the wrong cover
+   Setup matches by disc ID first, which is always right; only games
+   matched by name can be off. The Setup report lists those. Renaming
+   the file to the game's proper name and running Setup again
+   usually fixes it.
+
+ A game has no box art
+   It isn't in the online collections (homebrew never is), so its
+   cover is made from the game itself. If you added it after running
+   Setup, Cover Flow PSP makes one when it starts; run Setup again
+   for box art.
+
+ Games don't start / About says "Custom firmware: not found"
+   Cover Flow PSP needs custom firmware (ARK-4, PRO or LME) running.
+
+ A Game Boy or NES game won't open
+   Install an emulator (see "Where your games go"). Settings -> Game
+   Boy / NES Opens In chooses RetroArch or your own emulator first.
+
+ The first start took a while
+   Cover Flow PSP was making covers for games Setup didn't cover.
+   That happens once.
+
+ My memory card is full
+   Setup checks first and tells you how much room it needs. Covers
+   take about 140 KB per game.
+
+ Update Cover Flow PSP
+   Run the new Setup (or copy the new PSP folder). Your settings,
+   your music and backgrounds, and your UMD/case choices are kept.
+
+ Uninstall
+   Delete the folder PSP/GAME/CoverFlowPSP. Your games aren't touched.
+
+
+---------------------------------------------------------------------
+ SAY THANKS (only if you want to)
+---------------------------------------------------------------------
+
+ Cover Flow PSP is free and always will be. If it made your PSP
+ better and you'd like to buy me a coffee:
+
+     ko-fi.com/swaggheavyy
+
+ Sharing it with a friend helps just as much.
+
+
+---------------------------------------------------------------------
+ CREDITS
+---------------------------------------------------------------------
+
+ Made by SwaggHeavyy.
+ Inspired by RetroFlow (PS Vita) and Cover Flow Pro (PS3).
+ Box art: the RetroFlow cover collection and libretro-thumbnails.
+ Game databases: libretro-database (Redump and No-Intro).
+ See "Credits and licences.txt" for everything else.
+
+ PSP, PlayStation, Game Boy and NES are trademarks of their owners.
+ Cover Flow PSP isn't affiliated with Sony or Nintendo. Only play
+ games you own.
