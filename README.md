@@ -6,6 +6,7 @@
 
 Cover Flow PSP will always be free. If you enjoy it, feel free to support me on
 [Ko-fi](https://ko-fi.com/swaggheavyy). Made by **SwaggHeavyy**.
+Got a PS3 too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/CoverFlowPro).
 
 ![The PSP tab](docs/screenshots/psp-tab.png)
 
