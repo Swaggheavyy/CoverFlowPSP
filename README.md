@@ -2,11 +2,13 @@
 
 **Your PSP, PS1, Game Boy and NES games on a 3D shelf of real box art, right on your PSP.**
 
-### [⬇ Download Cover Flow PSP v1.0](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy)
+### [⬇ Download Cover Flow PSP v1.0](../../releases/latest) &nbsp;·&nbsp; [☕ Support me on Ko-fi](https://ko-fi.com/swaggheavyy) &nbsp;·&nbsp; [💬 Join the Discord](https://discord.gg/55SW5jUHv7)
 
 Cover Flow PSP will always be free. If you enjoy it, feel free to support me on
 [Ko-fi](https://ko-fi.com/swaggheavyy). Made by **SwaggHeavyy**.
 Got a PS3 too? Try [Cover Flow Pro](https://github.com/Swaggheavyy/CoverFlowPro).
+Show off your setup, share ideas or get help in the
+[Swagg Hub Discord](https://discord.gg/55SW5jUHv7).
 
 ![The PSP tab](docs/screenshots/psp-tab.png)
 
